@@ -1,4 +1,4 @@
-<!-- # 📘 Engineering Notes — Topics To Cover
+# 📘 Engineering Notes — Topics To Cover
 
 # 🧠 backend-engineering
 
@@ -452,4 +452,4 @@
 - 🟣 Can teach / design systems with it  
 - 🔴 Need revision
 - 🟤 Outdated / Needs Update
-- 🚧 In progress -->
+- 🚧 In progress
